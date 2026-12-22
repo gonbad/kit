@@ -1,0 +1,19 @@
+# Deliverables Registry
+
+*(Every external output under root `deliverables/` gets 6 core brief fields + 2 metadata lines before non-trivial building.)*
+
+## Deliverables
+
+*(none yet — populated during roadmap/deliverables steps)*
+
+<!-- Template for each deliverable (6 core brief fields + 2 metadata lines):
+### <Name>
+- **Path & Exact Format:** `deliverables/<slug>/` (or multi-component layout)
+- **Audience & Voice:** ...
+- **Core Value / Thesis:** ...
+- **Explicit IN / OUT Scope:** IN: ... | OUT: ...
+- **Structure / Key Components:** ...
+- **Agreed Verification Checks:** Blind Fresh-Eyes Audit + optional Convergence Check + ...
+- **Metadata — Build References (clean-room safe):** ...
+- **Metadata — Status:** `planned` | `built` | `verified`
+-->
