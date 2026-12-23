@@ -1,6 +1,6 @@
 # Workspace Constitution (`Kit`)
 
-Kit version: 1.0.0
+Kit version: 1.1.0
 
 ## 1. Unified Kit Identity
 
@@ -22,7 +22,7 @@ Every Project is one repository, one Obsidian vault (`docs/`), and one unified v
   - `config.md` — Comfort levels per domain, active settings, active capabilities, **canonical Workflow Table**, and audited external skills (`install_policy`, pinned 40-char `commit_sha`, `audited_date`, `scanners_passed`).
   - `sources.md` — Distilled goal and per-step reuse rules for `existing/` and external paths (zero blind copying).
   - `glossary.md` — Shared domain vocabulary (EN/FA or audience terms).
-  - `deliverables.md` — 6-field contract registry for every external deliverable under `deliverables/`.
+  - `deliverables.md` — Contract registry for every external deliverable under `deliverables/` (including separate `Explicitly IN scope` and `Explicitly OUT of scope` lines).
   - `roadmap.md` — Deferred ideas and future versions.
   - `method/conventions.md` — Always-read standing preferences, Informed Overrides, anti-patterns, pre-authorizations, and **immediately applied non-conflicting per-round lessons**.
   - `method/references.md` — `gold` / `avoid` exemplars.
@@ -45,11 +45,16 @@ Manage 4 language roles independently — never let input language or pasted tra
 3. **Product audience language**: Used for all end-user copy, UI strings, and audience examples.
 4. **Technical English**: API/CLI procedures, identifiers, commands, paths, and verbatim quotes stay in English.
 
-For Persian (RTL) Markdown and UI: start mixed-direction prose lines with a Persian word, isolate Latin commands and paths, and verify rendered RTL alignment when visual checks are agreed (forward points left, closed disclosure carets point left, expanded carets point down).
+For Persian (RTL) Markdown documents (and RTL UIs):
+- **Every mixed Persian–English line starts with a Persian word:** prose lines, bullets, headings, and table-label cells must begin with a Persian word (excluding pure-English fenced code blocks, standalone pure-English commands/paths, and YAML frontmatter). Prefer a natural Persian opener first; prepend **`به واقع`** *only* when a mixed line genuinely begins with a Latin token, identifier, or acronym and has no natural Persian opening word.
+- **Universal Persian labels & keys:** When `Document language` is Persian, write **all** headings, section titles, field keys (including `deliverables.md`), table column headers, status tags, and option labels in Persian — never standalone English keys like `Q1`, `Answer:`, `Why it matters:`, `Explicitly IN scope:`, or `Explicitly OUT of scope:`. Use **`سؤال ۱.`** (or `۱.`), **`چرا مهم است:`**, **`**پاسخ شما:**`**, and separate **`آنچه صراحتاً باید باشد (محدوده داخلی):`** / **`آنچه صراحتاً نباید باشد (خارج از محدوده):`** lines. When pure Persian would lose precision or lacks a standard equivalent, write **`اصطلاح فارسی (English equivalent)`**.
+- **Acronym exception:** Well-known technical acronyms (`MCP`, `API`, `URL`, `CLI`, `RTL`, `LTR`, `HTML`, `CSS`, `SVG`, `SQL`, `JWT`, `TLS`, `RBAC`, `JSON`, `YAML`, `SSH`, `GPU`, `OTP`, `ACP`, `UI`, `UX`) do not need forced Persian translations — still prepend **`به واقع`** if a mixed line begins with one.
+- **One option per line + Persian letters:** List every choice on its own line labeled **`الف`، `ب`، `ج`، `د`...** (never `A`/`B`/`C`), noting clear strengths/weaknesses (`مزیت` / `محدودیت`) when meaningful.
+- **UI RTL checks:** Isolate Latin commands/paths and verify rendered RTL alignment when visual checks are agreed (forward points left, closed disclosure carets point left, expanded carets point down).
 
 ## 4. Two-Layer Capability Personalization & Adaptive Expertise
 
-- **Operator capabilities** (`profile.md`): Auto-detect OS, shell, CPU, RAM, virtualization, installed tools, disk space, network reachability/mirrors, and AI host tools (web search, image generation, subagents, multi-choice picker, next-step `Tab` suggestions). Cite real facts when recommending stacks (e.g., *"keep Docker images minimal: 16 GB free disk"*).
+- **Operator capabilities** (`profile.md`): Auto-detect OS, shell, CPU, RAM, virtualization, installed tools, disk space, network reachability/mirrors, and AI host tools (web search, image generation, subagents, native multi-choice picker such as `ask_question`, `AskUserQuestion`, or `request_user_input`, next-step `Tab` suggestions). Cite real facts when recommending stacks (e.g., *"keep Docker images minimal: 16 GB free disk"*).
 - **Audience environment** (`deliverables.md` and product specs): Keep end-user OS, devices, and literacy separate from operator capabilities.
 - **Beginner-first adaptive tone (`config.md`):** Assume zero familiarity with Kits, slash commands, security jargon, or the domain stack until the user marks comfort in that domain. Switch to technical terminology *only* in domains marked experienced.
 

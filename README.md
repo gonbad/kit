@@ -1,6 +1,6 @@
 # Kit
 
-Kit version: 1.0.0
+Kit version: 1.1.0
 
 A single, zero-install, pure-Markdown workspace template for AI coding agents (**Claude Code**, **Codex CLI / Desktop**, **OpenCode**, and **Antigravity**) that adapts automatically to beginners and power users alike.
 
@@ -46,4 +46,4 @@ Open `docs/` in **Obsidian** anytime for the clean visual view of your living do
 
 ## Privacy & Clean-Room Boundary
 
-Keep secrets, API keys, tokens, proxy passwords, and personal reference books strictly out of Git (`.gitignore` covers `**/secrets/`, `.env*`, `kubeconfig*`, `/existing/*`, and `/modules/product-discovery/books/*`).
+Keep secrets, API keys, tokens, proxy passwords, local cluster packs, and personal reference books strictly out of Git (`.gitignore` covers `**/secrets/`, `.env*`, `kubeconfig*`, `packs/`, `/existing/*`, and `/modules/product-discovery/books/*`).

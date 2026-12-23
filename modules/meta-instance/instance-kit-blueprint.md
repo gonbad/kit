@@ -10,7 +10,7 @@ deliverables/instance-kit/
 │                                       assets/binaries/* (!README.md), while assets/manifest.json stays tracked
 ├── README.md                         ← Instance Kit version: X.Y.Z, purpose, custom commands
 ├── AGENTS.md / CLAUDE.md / GEMINI.md ← Byte-identical host entry pointers
-├── .claude/commands/<step>.md        ← Custom Two-Boundary step commands (zero /start)
+├── .claude/commands/<step>.md        ← Custom Two-Boundary step commands (direct-start)
 ├── .opencode/commands/<step>.md      ← Byte-identical copies
 ├── .agents/skills/<step>/SKILL.md    ← Byte-identical copies
 ├── docs/
@@ -32,9 +32,9 @@ deliverables/instance-kit/
 
 ## 2. Five Mandatory Invariants
 
-1. **Direct-Start (zero `/start`):** Bake default languages and operator capabilities into `docs/profile.md`. Spawned Instances start directly at custom Step 1.
+1. **Direct-Start (baked-in onboarding):** Bake default languages and operator capabilities into `docs/profile.md`. Spawned Instances start directly at custom Step 1 with no onboarding/language-setup command.
 2. **Two-Boundary Step Rule (`قاعده دو مرز گام`) & Safe Re-Runs:** Create a new custom slash command **whenever** a step requires either a **Human Verification Gate** or a **Model / Execution-Mode Switch**. Re-runs append new `NN-<step>-*.md` files inside `docs/runs/`. Always end with a final wrap-up step (e.g., `/wrap`) writing the final report, populating secret-free `docs/instance-feedback.md`, updating `docs/status.md` (`Status: completed`), and committing `Source: assistant`.
-3. **5-Host Collision Watchlist (33 high-risk built-in names):** Keep custom commands lowercase kebab-case, omit `start`, mirror byte-identically across all 4 hosts, and check against Claude Code, Codex CLI, Codex Desktop, OpenCode, and Antigravity — avoiding:
+3. **5-Host Collision Watchlist (33 high-risk built-in names):** Keep custom commands lowercase kebab-case, omit any onboarding/setup command, mirror byte-identically across all 4 hosts, and check against Claude Code, Codex CLI, Codex Desktop, OpenCode, and Antigravity — avoiding:
    ```text
    plan, review, run, verify, design, feedback, update, clean, init, status, diff,
    export, reset, resume, share, stop, tasks, undo, help, new, debug, fork, loop,

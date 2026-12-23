@@ -1,6 +1,6 @@
 # Step `03-roadmap`: Plain-Language Roadmap & Environment Check
 
-> **Plain-language goal:** Turn your idea into a clear, right-sized plan of steps — hiding internal Kit jargon unless you ask for it — and check optional online backup and missing tools right at the end so you never need a separate setup step.
+> **Plain-language goal:** Turn your idea into a clear, right-sized plan of steps — hiding internal Kit jargon unless you ask for it — and check optional online backup and missing tools in one quick step right here.
 
 **This is the only step that scans root `modules/README.md`.**
 
@@ -16,7 +16,7 @@
      - *Project shape (never assume one folder!):* If the project has multiple parts (for example a desktop app + central server + web admin panel), ask explicitly whether they belong together or in separate folders — and ask whether **visual screens must be previewed and approved as interactive HTML/CSS/image mockups before any app code is written** (maps quietly to `web-app` + `design`).
      - *Optional capabilities:* Silently map only truly relevant capabilities from `modules/README.md` (e.g., hosting server vs. Kubernetes vs. local-only, GPU notebook, batch worker offloading, multi-layer pipeline, repeatable generator, curated security-skills list). Ask sub-questions **only after** the user confirms wanting that capability!
    - When the user *is* marked experienced in a domain, include a concise folded `> [!note]- Internal details` callout naming the selected modules and step files so they can inspect or customize freely.
-3. **Environment, Backup & Tool Check (right here — no separate setup step!):**
+3. **Environment, Backup & Tool Check (right here):**
    - Check `docs/living/profile.md` for what is already installed vs. missing for the chosen goal.
    - Ask plain-language yes/no questions **only** for missing items (never nag about things already set up):
      - If remote Git backup is still `unset` (and Git is available): *"Would you like me to save a private backup copy online too, or keep everything only on this computer?"* (Never ask for tokens/passwords in chat or URLs; record `bypassed` if declined so `Kit` never asks again.)
@@ -27,7 +27,7 @@
 5. **Converge & Generate Tailored Steps (`docs/steps/04-<slug>.md`, …):**
    - Write **`docs/living/config.md`** with Comfort Levels, settings (`Pace`, `Remote Git backup`, `Last configured in`), active capabilities/modules (`inactive` preserved on deactivation), **canonical Workflow Table** (`# | Command | Step File | Status | Plain-Language Outcome | Next Action`), and `Approved External Skills` (fail-closed `install_policy: discovery-only` by default).
    - Sync `Remote backup status:` in `docs/living/profile.md`.
-   - Generate lean, zero-boilerplate step files on `fast` pace — or thorough step files on `careful` pace — using **valid lowercase ASCII `[a-z0-9-]+` slugs** (transliterate non-Latin titles; reject empty/traversal/symlink names; never silently overwrite existing custom step files). **Do NOT emit `handoffs:` YAML frontmatter** — compute next step dynamically from `docs/living/config.md` *(optional `fresh_session: true` hint only on build steps)*.
-   - **Pre-build hygiene defaults automatically wired:** On multi-spec projects, include a brief optional read-only cross-doc consistency check before the first build step; before writing app code, include a 5-line stack-aware `.gitignore`/`.dockerignore`/`.env*` check.
+   - Generate lean, zero-boilerplate step files on `fast` pace — or thorough step files on `careful` pace — using **valid lowercase ASCII `[a-z0-9-]+` slugs** (transliterate non-Latin titles; reject empty/traversal/symlink names; never silently overwrite existing custom step files). Compute the next step dynamically from `docs/living/config.md` *(optional `fresh_session: true` frontmatter hint only on build steps)*.
+   - **Pre-build hygiene defaults automatically wired:** On multi-spec projects, include a brief optional read-only cross-doc consistency check before the first build step; before writing app code, include a 5-line stack-aware `.gitignore`/`.dockerignore`/`.env*` check (and verify `packs/` is git-ignored whenever Kubernetes deployment is selected).
    - Update `docs/living/status.md` (`03-roadmap` → `✅`, `<first-pending>` → `🔵`, `Active step: <first-pending>`, `Current focus: <first-pending>`, Progress Rail derived from `config.md`, `Active input: none`, `Pending review: none`, `Waiting for user: none`, `Next action: /step <first-pending>`), and commit (`Source: assistant`, push if backup enabled).
-6. **Hand Off:** Offer the **3-option end-of-step handoff** (read/comment `docs/living/config.md` or any generated step file, move to `<first-pending>` via `ok`/`باشه`/`Tab`/fresh-session `/step <first-pending>`, or do something else), plus Progress Rail and 2-command footer.
+6. **Hand Off:** Offer the **3-option end-of-step handoff** — **call the active host's native multi-choice picker whenever available** (`ask_question` on Antigravity, `AskUserQuestion` on Claude Code, `request_user_input` on Codex); fall back to plain text *only* if unavailable: (1) read/comment `docs/living/config.md` or any generated step file, (2) move to `<first-pending>` via `ok`/`باشه`/`Tab`/fresh-session `/step <first-pending>`, or (3) do something else — plus Progress Rail and 2-command footer.

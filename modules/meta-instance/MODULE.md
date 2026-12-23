@@ -28,7 +28,7 @@ Turns a repeatable multi-step task into one versioned hybrid **`Instance Kit`** 
 
 - **`rules`:** Compile domain Master Rules / Checklist (`docs/living/rules.md`).
 - **`pipeline`:** Split Instance steps using the **Two-Boundary Step Rule** (Human Verification Gate or Model/Execution-Mode Switch) + 5-host collision watchlist.
-- **`build-kit`:** Assemble clean-room hybrid `deliverables/instance-kit/` (4-host mirrors, zero `/start`, baked-in languages/profile, `assets/`).
+- **`build-kit`:** Assemble clean-room hybrid `deliverables/instance-kit/` (4-host mirrors, direct-start with no onboarding command, baked-in languages/profile, `assets/`).
 - **`new-instance`:** Stamp and spawn `../instances/<slug>/` (with sandbox shell fallback script if host blocks writes outside repo root).
 - **`evolve`:** Triage secret-free `docs/instance-feedback.md` across 4 layers and release the next `Instance Kit` version.
 

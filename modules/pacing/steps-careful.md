@@ -6,7 +6,7 @@ Top-down, spec-first workflow for multi-component, high-risk, or long-lived proj
 Align shared domain terms (`Term (EN)` | `Term (Audience / FA)` | `Meaning`) in `docs/living/glossary.md`. Skip (`⏭️`) on `v2.0+` when unchanged.
 
 ## Step: `deliverables`
-Converge each external output's 6-field contract in `docs/living/deliverables.md` (`Path & Exact Format`, `Audience & Voice`, `Core Value / Thesis`, `Explicit IN / OUT Scope`, `Structure / Key Components`, `Agreed Verification Checks`, plus `Build References` and `Status: planned`).
+Converge each external output's brief in `docs/living/deliverables.md` (`Path & Exact Format`, `Audience & Voice`, `Core Value / Thesis`, separate `Explicitly IN scope` and `Explicitly OUT of scope` lines, `Structure / Key Components`, `Agreed Verification Checks`, plus `Build References` and `Status: planned`). When `Document language` is Persian, write all keys in Persian (with `(English)` when helpful).
 
 ## Step: `specs`
 Author or revise focused specs under `docs/living/product/<slug>.md`.

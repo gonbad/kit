@@ -19,7 +19,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | *(filled in after `03-roadmap`)* | — | — | — | — |
 
-## Planned Steps (Canonical Order & Progress)
+## Planned Steps (Workflow Table)
 
 | # | Command | Step File | Status | Plain-Language Outcome | Next Action |
 | :---: | :--- | :--- | :---: | :--- | :--- |

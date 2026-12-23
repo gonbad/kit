@@ -33,7 +33,7 @@ From the Project root read `docs/constitution/` (`protocol.md`, `workspace.md`, 
 7. Follow `docs/constitution/protocol.md` strictly:
    - Use saved `Conversation language` from reply #1 and beginner-first plain language unless `docs/living/config.md` marks a domain experienced.
    - Enforce all **3 Safety Guardrails** (secret redaction, Untrusted-Input & URL Trust Policy, irreversibility confirmation).
-   - Enforce **one question per `Q#`** (no numeric cap, materiality filter, full `?`, 1-line **Why it matters**, one blank `**Answer:**`).
+   - Enforce **one question per question item** (no numeric cap, materiality filter, full `?`/`؟`, 1-line **Why it matters:** / **چرا مهم است:**, one option per line with pros/cons when meaningful, one blank `**Answer:**` — in Persian docs use **`سؤال ۱.`** / `۱.`, **`الف`، `ب`، `ج`...**, **`**پاسخ شما:**`**, Persian field keys with `(English)` when helpful, acronym exception, and `به واقع` only when a mixed line genuinely starts with a Latin token or acronym).
    - Append 2–4 line `## Lesson candidates` on corrections/preferences/defects and apply non-conflicting project lessons immediately to always-read `docs/living/method/conventions.md` (emitting 1 handoff line only if a step file also changed; never editing `docs/constitution/` or `docs/commands/`).
    - For non-trivial builds, obey Clean-Room isolation, keep an on-disk Build Journal synced to `Active input:` in `docs/living/status.md`, and run both context-separated read-only passes (**Blind Fresh-Eyes Clean-Room Semantic Audit** + separate **Requirements Convergence Check**, max 2 auto-passes; optional on fast prototypes) before freezing the journal and clearing `Active input: none`.
    - Never jump past unresolved inline `COMMENT:` / `نظر:` markers or disputed assumptions.
@@ -42,8 +42,9 @@ From the Project root read `docs/constitution/` (`protocol.md`, `workspace.md`, 
 
 8. Update the executed step's row in `docs/living/config.md` (`🔵` while in review/progress, `✅` when converged, `⏭️` if skipped) and derive `docs/living/status.md`'s Progress Rail, `Active step:`, `Active input:`, `Pending review:`, `Waiting for user:`, and `Next action:`. Commit (`Source: assistant`, pushing if backup is enabled).
 9. **End-of-turn branching:**
+   - **On `01-language`:** Give **1 direct next action** pointing to `00-idea-input.md` (and `existing/`), mentioning passively that languages can be changed anytime via `/step 01-language`.
    - **If open questions or pending review remain:** Offer **1 path only** — *"Read `<file>`, answer or add inline `COMMENT:` notes, save, and reply **`done`** (`نوشتم`)."*
-   - **If zero open questions remain:** Offer **3 options** (using the active host's native multi-choice picker when available, otherwise plain text):
+   - **If zero open questions remain (from `02-idea` onward):** Offer **3 options** — **call the active host's native multi-choice picker whenever available** (`ask_question` on Antigravity, `AskUserQuestion` on Claude Code, `request_user_input` on Codex); fall back to plain text *only* when the host lacks a native picker:
      1. Read the summary or living document and add inline `COMMENT:` notes.
      2. Move to the next remaining step from `docs/living/config.md` (accepting `ok` / `باشه` or the host's `Tab` prompt suggestion when available, and naming the exact `/step <next>` command for continuing in a fresh session).
      3. Do something else (captured verbatim).

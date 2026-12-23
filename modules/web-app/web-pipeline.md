@@ -4,7 +4,7 @@ Adapt depth freely to `Pace` (`fast` may combine `web-prd`..`web-arch` into one 
 
 ## 1. `web-prd` (`docs/living/product/prd.md`)
 - Problem, target users, and **per-surface** audience environment (OS/devices/browsers/literacy — distinct from operator `profile.md`).
-- Core journeys, explicit IN / OUT scope, non-goals → `docs/living/roadmap.md`.
+- Core journeys, separate `Explicitly IN scope` and `Explicitly OUT of scope` lists, non-goals → `docs/living/roadmap.md`.
 
 ## 2. `web-data` (`docs/living/product/data-model.md`)
 - Plain-noun business entities, ownership, relationships, lifecycle states, and concurrency invariants before committing to schemas.

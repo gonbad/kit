@@ -25,7 +25,7 @@ Lightweight, honest reality-check before building an unproven idea — **for any
 
 ## 3. Contributed Steps (`docs/steps/<NN>-<slug>.md`)
 
-- **`discover`** *(single step — zero 5-file ceremony!)*:
+- **`discover`** *(single lightweight step)*:
   1. **Evidence Against & Existing Alternatives:** Actively look for reasons *not* to build this (mature open-source/commercial alternatives, real user friction, cost of maintenance). Apply the **URL Trust Policy** if researching external pages!
   2. **Fact vs. Assumption tagging:** Tag every claim **`cited`** (verified source/observation) vs. **`ASSUMPTION`** (unproven belief).
   3. **Optional product frameworks** *(only when `full customer product discovery` is selected — see [frameworks.md](frameworks.md))*.

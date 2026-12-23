@@ -12,6 +12,7 @@ id_ed25519*
 **/known_hosts*
 **/credentials*
 kubeconfig*
+packs/
 
 # Host, editor, and build caches
 .DS_Store

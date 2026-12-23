@@ -9,10 +9,13 @@ Short, sanitized examples illustrating how `Kit` behaves in practice.
 > 1. Do you want VPS or Kubernetes? 2. Should admins log in with email or phone?
 > **Answer:**
 
-**Good (one decision, full `?`, 1-line stake, one `Answer:`):**
+**Good (one decision, full `?`, 1-line stake, one option per line with pros/cons, one `Answer:`):**
 > ### Q4. Where should the web app run once it works on your computer?
 > - **Why it matters:** Chooses whether we prepare simple Docker files for a single server or Kubernetes manifests.
-> - **Options:** **A (Recommended)** Run on a single server first · **B** Deploy to an existing Kubernetes cluster · **C** Keep local only for now.
+> - **Options:**
+>   - **A (Recommended):** Run on a single server first — *Pro:* fastest setup and lower cost. *Con:* manual scaling later.
+>   - **B:** Deploy to an existing Kubernetes cluster — *Pro:* zero extra server management. *Con:* requires cluster access and pack setup.
+>   - **C:** Keep local only for now — *Pro:* zero deployment risk. *Con:* no external access yet.
 > - **Answer:**
 
 ## 2. Beginner-First vs. Experienced Framing (`03-roadmap`)
@@ -47,3 +50,24 @@ When a goal spans multiple surfaces, `03-roadmap` asks about layout before creat
 - **Analysis (`01-analysis-login-crash.md`):** Merit verdict = `valid`; root cause = `Product defect` (empty password dereference in `auth/login.ts`); planned files = `auth/login.ts`, `auth/login.test.ts`.
 - **Fix (`02-build-journal-login-crash.md`):** If root cause turns out to live in `api/validate.ts` instead, **stop editing**, log under **Deviations from Assessment**, and re-triage.
 - **Read-only verify:** `unit tests` = `passed`; `actual empty-password form submit` = `not-run` (no browser available) → honest verdict = **`partial`** (never claim `verified` until the symptom itself is exercised!).
+
+## 7. Persian (RTL) Analysis Round & Deliverables Keys
+
+When `Document language` is **Persian**, every mixed line starts with a Persian word (using `به واقع` *only* when no natural Persian opener fits), **all** headings/keys/options/labels are Persian (with `(English)` when helpful; acronyms like `MCP` and `API` exempt), options sit one per line (`الف`/`ب`/`ج` + pros/cons), and `IN` / `OUT` occupy two separate lines:
+
+> ### سؤال ۱. چطور `MCP`‌های شخصی در نسخه اول تعریف شوند؟
+> - **چرا مهم است:** مرز امنیتی تنظیمات محلی کاربر و حجم کار نسخه اول را مشخص می‌کند.
+> - **گزینه‌ها:**
+>   - **الف (پیشنهادی):** فقط تعریف دستی در صفحه تنظیمات پیشرفته — *مزیت:* ایمنی بیشتر در برابر تزریق دستور. *محدودیت:* راحتی کمتر نسبت به ویرایش گفت‌وگویی.
+>   - **ب:** پیشنهاد تغییر از طریق گفت‌وگو با کارت تأیید واضح — *مزیت:* تجربه کاربری سریع‌تر. *محدودیت:* نیاز به طراحی و آزمون کارت تأیید.
+> - **پاسخ شما:**
+
+Sample mixed bullet genuinely starting with an acronym (showing `به واقع` fallback):
+
+> - به واقع `API` درگاه مرکزی کلیدهای تأمین‌کننده را فقط سمت سرور نگه می‌دارد.
+
+Sample Persian `deliverables.md` entry keys (separate IN and OUT lines):
+
+> - **مسیر و قالب دقیق (Path & Exact Format):** `deliverables/api/` (سرویس قابل کانتینرسازی)
+> - **آنچه صراحتاً باید باشد (محدوده داخلی):** درگاه اصلی، دفترکل اتمیک، بررسی سلامت سرویس
+> - **آنچه صراحتاً نباید باشد (خارج از محدوده):** نگهداری کلید محرمانه در کلاینت، پنل پیامک واقعی
