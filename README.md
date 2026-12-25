@@ -1,6 +1,6 @@
 # Kit
 
-Kit version: 1.1.0
+Kit version: 1.2.0
 
 A single, zero-install, pure-Markdown workspace template for AI coding agents (**Claude Code**, **Codex CLI / Desktop**, **OpenCode**, and **Antigravity**) that adapts automatically to beginners and power users alike.
 
@@ -29,8 +29,8 @@ Open `docs/` in **Obsidian** anytime for the clean visual view of your living do
 
 ## What Makes `Kit` Different
 
-- **One workspace for every workflow:** Quick prototypes, carefully planned products, apps with multiple parts (such as desktop, server, and web admin), visual previews approved before coding, reusable generators, bulk offloading, multi-stage pipelines, cloud GPU notebooks, single-server or cluster hosting, and product reality checks — enabled quietly behind the scenes when your goal actually calls for them.
-- **Beginner-first, expert-ready:** Plain language by default; concise technical details unlock only in domains where you say you're comfortable.
+- **One workspace for every workflow:** Quick prototypes, carefully planned products, apps with multiple parts (such as desktop, server, and web admin), visual previews approved before coding, reusable generators, bulk offloading, multi-stage pipelines, cloud GPU notebooks, restricted-network proxy/mirror setup (only when needed), unified deployment (single server, Kubernetes, **or your own platform/API/MCP**), and product reality checks — enabled quietly behind the scenes when your goal actually calls for them.
+- **Open choices, beginner-first, expert-ready:** Plain language by default, every step opens with a brief *"About this step"* intro, multi-option choices always include *"your own option"*, and concise technical details unlock only in domains where you say you're comfortable.
 - **Safe by default:** 3 explicit **Safety Guardrails** (secret redaction, untrusted-input/URL/skill isolation with security-skills locked to verified snapshots, and explicit confirmation before irreversible actions), while every workflow rule stays customizable.
 - **Two clean-room quality checks:** A fresh-eyes readability review **plus** a separate check comparing every planned requirement against the finished output before shipping non-trivial deliverables.
 

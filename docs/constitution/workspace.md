@@ -1,10 +1,10 @@
 # Workspace Constitution (`Kit`)
 
-Kit version: 1.1.0
+Kit version: 1.2.0
 
 ## 1. Unified Kit Identity
 
-This **Project (`پروژه`)** uses **`Kit` (`کیت`)** — a single, zero-install, pure-Markdown workspace template supporting fast prototypes, careful spec-driven products, multi-component software apps, visual design previews, repeatable multi-instance workflows, bulk offloading, layered pipelines, Colab GPU work, VPS/Kubernetes deployment, and product discovery through **2 fixed core commands** (`/step` and `/new-version`).
+This **Project (`پروژه`)** uses **`Kit` (`کیت`)** — a single, zero-install, pure-Markdown workspace template supporting fast prototypes, careful spec-driven products, multi-component software apps, visual design previews, repeatable multi-instance workflows, bulk offloading, layered pipelines, Colab GPU work, restricted-network access (when needed), VPS/Kubernetes/custom-platform (API/MCP) deployment, and product discovery through **2 fixed core commands** (`/step` and `/new-version`).
 
 Every Project is one repository, one Obsidian vault (`docs/`), and one unified version history (`docs/versions/v1/`, `docs/versions/v2/`, …).
 
@@ -22,7 +22,7 @@ Every Project is one repository, one Obsidian vault (`docs/`), and one unified v
   - `config.md` — Comfort levels per domain, active settings, active capabilities, **canonical Workflow Table**, and audited external skills (`install_policy`, pinned 40-char `commit_sha`, `audited_date`, `scanners_passed`).
   - `sources.md` — Distilled goal and per-step reuse rules for `existing/` and external paths (zero blind copying).
   - `glossary.md` — Shared domain vocabulary (EN/FA or audience terms).
-  - `deliverables.md` — Contract registry for every external deliverable under `deliverables/` (including separate `Explicitly IN scope` and `Explicitly OUT of scope` lines).
+  - `deliverables.md` — Contract registry for every external deliverable under `deliverables/` (5 plain user-facing brief fields — including separate `Explicitly IN scope` and `Explicitly OUT of scope` lines — plus a folded AI-maintained internal metadata block for `Build References` and `Status`).
   - `roadmap.md` — Deferred ideas and future versions.
   - `method/conventions.md` — Always-read standing preferences, Informed Overrides, anti-patterns, pre-authorizations, and **immediately applied non-conflicting per-round lessons**.
   - `method/references.md` — `gold` / `avoid` exemplars.
@@ -47,7 +47,9 @@ Manage 4 language roles independently — never let input language or pasted tra
 
 For Persian (RTL) Markdown documents (and RTL UIs):
 - **Every mixed Persian–English line starts with a Persian word:** prose lines, bullets, headings, and table-label cells must begin with a Persian word (excluding pure-English fenced code blocks, standalone pure-English commands/paths, and YAML frontmatter). Prefer a natural Persian opener first; prepend **`به واقع`** *only* when a mixed line genuinely begins with a Latin token, identifier, or acronym and has no natural Persian opening word.
-- **Universal Persian labels & keys:** When `Document language` is Persian, write **all** headings, section titles, field keys (including `deliverables.md`), table column headers, status tags, and option labels in Persian — never standalone English keys like `Q1`, `Answer:`, `Why it matters:`, `Explicitly IN scope:`, or `Explicitly OUT of scope:`. Use **`سؤال ۱.`** (or `۱.`), **`چرا مهم است:`**, **`**پاسخ شما:**`**, and separate **`آنچه صراحتاً باید باشد (محدوده داخلی):`** / **`آنچه صراحتاً نباید باشد (خارج از محدوده):`** lines. When pure Persian would lose precision or lacks a standard equivalent, write **`اصطلاح فارسی (English equivalent)`**.
+- **Mid-line adjacent non-Persian tokens rule:** Inside a Persian sentence, keep a **single coherent multi-word Latin phrase, title, or backticked command** intact (zero Persian connectors inserted inside it — e.g., `harry potter and the goblet of fire` or `` `docker compose up` ``). However, whenever **two distinct non-Persian phrases, identifiers, acronyms, or numbers** sit next to each other separated only by spaces or punctuation, insert a short natural Persian connector (`و`، `یا`، `با`، `در`، `از`، `نسخه`، `برای`) — or **`به واقع`** when no smoother word fits — so RTL ordering stays unambiguous.
+- **Plain status wording (zero confusing jargon):** In Persian user-facing docs, write **`نهایی‌شده` / `تأییدشده`** (never `قفل`) and **`منتظر پاسخ شما` / `هنوز تصمیم‌گیری نشده`** (never `باز`). In English, write **`decided` / `confirmed`** (never `locked`) and **`needs your answer`** where `open` is ambiguous.
+- **Universal Persian labels & keys:** When `Document language` is Persian, write **all** headings, section titles, field keys (including `deliverables.md`), table column headers, status tags, and option labels in Persian — never standalone English keys like `Q1`, `Answer:`, `Why it matters:`, `Explicitly IN scope:`, or `Explicitly OUT of scope:`. Use **`سؤال ۱.`** (or `۱.`), **`چرا مهم است:`**, **`**پاسخ شما:**`**, and separate **`آنچه صراحتاً باید باشد (در محدوده پروژه):`** / **`آنچه صراحتاً نباید باشد (خارج از محدوده):`** lines. When pure Persian would lose precision or lacks a standard equivalent, write **`اصطلاح فارسی (English equivalent)`**.
 - **Acronym exception:** Well-known technical acronyms (`MCP`, `API`, `URL`, `CLI`, `RTL`, `LTR`, `HTML`, `CSS`, `SVG`, `SQL`, `JWT`, `TLS`, `RBAC`, `JSON`, `YAML`, `SSH`, `GPU`, `OTP`, `ACP`, `UI`, `UX`) do not need forced Persian translations — still prepend **`به واقع`** if a mixed line begins with one.
 - **One option per line + Persian letters:** List every choice on its own line labeled **`الف`، `ب`، `ج`، `د`...** (never `A`/`B`/`C`), noting clear strengths/weaknesses (`مزیت` / `محدودیت`) when meaningful.
 - **UI RTL checks:** Isolate Latin commands/paths and verify rendered RTL alignment when visual checks are agreed (forward points left, closed disclosure carets point left, expanded carets point down).
@@ -64,7 +66,7 @@ For Persian (RTL) Markdown documents (and RTL UIs):
 - **Silent local Git first:** `01-language` sets up local Git (attempting install if missing; falling back honestly only if install fails or is declined) with zero remote prompt. `03-roadmap` checks optional remote backup once and records either the verified user-owned remote or `bypassed`.
 - **Milestone backup:** When a verified user-owned remote exists and backup is enabled, push reviewed checkpoints on the active working branch automatically and report offline/pending backups honestly.
 - **Separate Git repos for deliverables:** Use explicit Git submodules (`.gitmodules`) or `.gitignore` — never commit an unregistered nested `.git`.
-- **Secrets:** Store exclusively in git-ignored `docs/secrets/` (owner-only permissions). Check `git check-ignore` and staged files before every commit/push.
+- **Secrets:** Store exclusively in git-ignored `docs/secrets/` (owner-only permissions; runtime `.env` files stay git-ignored too). Check `git check-ignore` and staged files before every commit/push.
 
 ## 6. Verification, Progress Rail & Standard Footer
 

@@ -29,6 +29,7 @@ Provides a **pre-vetted, SHA-pinned whitelist** covering common code vulnerabili
 
 - **Project focus / threats:** Which areas apply (web/API security, UI/design preview, React/Next.js architecture, TDD/verification workflow, web performance)?
 - **Install scope:** Project-local vs. user global *(never auto-install without explicit `"yes"`)*.
+- **Your own skill / source:** User-supplied skills or private repos are welcome — apply the same Safety Guardrail #2 review (HTTPS-only, TLS on, static scan + line-level audit, explicit `"yes"`).
 
 ## 3. Contributed Steps (`docs/steps/<NN>-<slug>.md`)
 

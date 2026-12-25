@@ -20,10 +20,10 @@ Blueprints for running high-volume, repetitive tasks (large repo diff audits, ba
 
 ## 2. `/step 03-roadmap` Questions & Settings *(asked only after accepted)*
 
-- **Free/low-cost Layer-1 CLI/model:** e.g., `devin acp --process-model in-process`, free coding CLI, or local model endpoint *(default: detect installed CLIs from `profile.md`)*.
+- **Free/low-cost Layer-1 CLI/model:** e.g., `devin acp --process-model in-process`, free coding CLI, local model endpoint, or **your own CLI / API / MCP worker** *(default: detect installed CLIs from `profile.md`)*.
 - **Strong planning / Layer-2 model:** e.g., current AI host model *(default: active session model)*.
 - **Estimated item/byte volume & target output format:** e.g., Markdown reports, compact JSON/JSONL, or translation chunks.
-- **Proxy requirement:** none vs. HTTP/SOCKS proxy *(store proxy credentials strictly in `docs/secrets/`)*.
+- **Proxy requirement:** none vs. HTTP/SOCKS proxy *(see `network-access`; store proxy credentials strictly in `docs/secrets/`)*.
 - **Parallel workers (`--workers`):** `1` *(default)* or `N` with isolated `git worktree` per worker.
 - **Layer-2 Supervisor wanted?** `yes` / `no` *(default: `yes` for runs expected to exceed ~30 minutes)*.
 

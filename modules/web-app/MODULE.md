@@ -23,7 +23,8 @@ Composable spec-to-verify pipeline for websites, SaaS portals, API backends, **a
 - **Surfaces / components:** Single app (`deliverables/app/`) **OR multi-component** — explicitly list every surface (e.g., Desktop client, API/gateway server, Web admin panel) and confirm **one monorepo** (`deliverables/app/apps/{desktop,api,admin}/`) vs. **separate folders** (`deliverables/{desktop,api,admin}/`) and whether each shares this repo or uses separate Git repos/submodules.
 - **Scope:** frontend-only · full-stack API + DB · multi-component system.
 - **Audience direction:** LTR · RTL (e.g., Persian) · bilingual (ask per surface — e.g., admin Persian RTL, client bilingual!).
-- **Paired capabilities:** `design` *(strongly recommended with explicit pre-code preview guarantee!)*, `server-infra` (VPS), `k8s-deploy` (Kubernetes).
+- **Paired capabilities:** `design` *(strongly recommended with explicit pre-code preview guarantee!)*, `deploy` *(VPS, Kubernetes, or your own platform/API/MCP)*, `network-access` *(when package registries are restricted)*.
+- **Your own option:** Allow custom frameworks, layouts, or toolchains supplied by the user — confirm any trade-offs once plainly.
 
 ## 3. Contributed Steps (`docs/steps/<NN>-<slug>.md`)
 
@@ -42,5 +43,5 @@ Composable spec-to-verify pipeline for websites, SaaS portals, API backends, **a
 
 ## 6. Composition Hooks, Risks & Workarounds
 
-- Inserts `design` **strictly before** every UI build step when `design` is active; appends VPS or Kubernetes deploy steps after `web-verify`.
-- *Scope-drift risk:* Assuming one folder for a 3-part system tangles specs and builds; *workaround:* lock exact component folders and per-surface audience languages during `03-roadmap`.
+- Inserts `design` **strictly before** every UI build step when `design` is active; wires `network-access` early when registries are blocked; appends `deploy` steps after `web-verify`.
+- *Scope-drift risk:* Assuming one folder for a 3-part system tangles specs and builds; *workaround:* confirm exact component folders and per-surface audience languages during `03-roadmap`.

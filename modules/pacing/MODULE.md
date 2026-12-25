@@ -26,7 +26,7 @@ Sets how much upfront planning runs before building, without disabling any of th
 ## 3. Contributed Steps (`docs/steps/<NN>-<slug>.md`)
 
 - **`fast`:** lean `triage`, `build` *(re-runnable)*, optional `graduate` — adapted from [steps-fast.md](steps-fast.md) and [handoff-schema.md](handoff-schema.md). *(Zero boilerplate!)*
-- **`careful`:** `glossary`, `deliverables`, `specs` (with `Clear/Partial/Missing` coverage scan, no question cap, `?` + *Why it matters*), optional read-only `consistency-check`, `build` — adapted from [steps-careful.md](steps-careful.md).
+- **`careful`:** `glossary`, `deliverables`, `specs` (draft-first, with strictly internal `Clear/Partial/Missing` gap check — never printed as a table — no question cap, `?` + *Why it matters*), optional read-only `consistency-check`, `build` — adapted from [steps-careful.md](steps-careful.md).
 
 ## 4. Living Docs & Paths Created
 

@@ -20,9 +20,9 @@ Offloads GPU/TPU compute (embeddings, model training/fine-tuning, audio/video se
 
 ## 2. `/step 03-roadmap` Questions & Settings *(asked only after accepted)*
 
-- **Compute tier:** `free T4` *(default)* vs. paid `L4` / `A100` / `H100` *(state cost/quota risk clearly before choosing paid tiers)*.
+- **Compute tier:** `free T4` *(default)* vs. paid `L4` / `A100` / `H100` *(state cost/quota risk clearly before choosing paid tiers)* vs. **your own GPU host/cloud API** *(e.g., Kaggle, Vast.ai, RunPod, local server — credentials strictly in `docs/secrets/`)*.
 - **Auth mode:** `oauth2` *(default)* vs. `adc` *(Application Default Credentials)*.
-- **Proxy needed?** `no` *(default)* vs. `yes` *(store proxy credentials in `docs/secrets/`)*.
+- **Proxy needed?** `no` *(default)* vs. `yes` *(see `network-access`; store proxy credentials in `docs/secrets/`)*.
 - **Local output folder (outside `docs/`):** e.g., `layers/<layer>/` or `models/`.
 
 ## 3. Contributed Steps (`docs/steps/<NN>-<slug>.md`)

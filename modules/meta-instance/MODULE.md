@@ -22,7 +22,7 @@ Turns a repeatable multi-step task into one versioned hybrid **`Instance Kit`** 
 
 - **Instance versioning cycle:** **`pre-opened Minor version`** *(default — open `v1.X` before spawning `../instances/<slug>/` with pre-filled `input/`, converging feedback inside that same open Minor version; honestly noted as `[full return trip still under live validation]`)* vs. **classic post-instance `/evolve`**.
 - **Binary asset portability:** **`Smart Hybrid`** *(default — immutable versioned filenames + relative symlink on same filesystem)* vs. **`Full Copy`** *(verify SHA-256)*.
-- **Default Instance root:** `../instances/<slug>/` *(overridable per call)*.
+- **Default Instance root:** `../instances/<slug>/` *(overridable per call — or your own chosen layout/storage folder)*.
 
 ## 3. Contributed Steps (`docs/steps/<NN>-<slug>.md`)
 

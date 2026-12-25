@@ -1,6 +1,6 @@
 # Modular VPS, Proxy, TLS & Deployment Guide
 
-Enable only the modules selected in `docs/living/config.md`. Store **zero** server passwords, tokens, private keys, or raw proxy credentials in tracked docs — keep them strictly in git-ignored `docs/secrets/` (owner-only permissions, `chmod 600` on keys/files).
+Enable only the toggles selected in `docs/living/config.md` *(for dev-machine sanction-bypass, VLESS, Shecan Pro DNS, or domestic package mirrors, see the `network-access` module)*. Store **zero** server passwords, tokens, private keys, or raw proxy credentials in tracked docs — keep them strictly in git-ignored `docs/secrets/` (owner-only permissions, `chmod 600` on keys/files).
 
 ## 1. Passwordless SSH Key Setup & Hardening *(toggle)*
 - Generate a dedicated Ed25519 key pair distinct from any GitHub key (`ssh-keygen -t ed25519`).
@@ -10,7 +10,7 @@ Enable only the modules selected in `docs/living/config.md`. Store **zero** serv
 
 ## 2. HTTP / HTTPS / Xray Proxies *(toggle)*
 - Keep inbound/outbound proxy URLs, UUIDs, and auth strings exclusively in `docs/secrets/` or `.env` (git-ignored).
-- Run a quick reachability test (`curl -fsSLI`) confirming upstream access; strip/redact `user:pass@` from logs and shell history.
+- Run a quick reachability test (`curl -fsSLI --max-time 8 <url>`) confirming upstream access; strip/redact `user:pass@` from logs and shell history.
 - Scope proxy environment variables (`HTTP_PROXY`, `HTTPS_PROXY`, `NO_PROXY=localhost,127.0.0.1,::1`) cleanly to services needing them.
 
 ## 3. TLS Strategy *(toggle: Domain vs. IP-Based)*
@@ -28,5 +28,6 @@ Enable only the modules selected in `docs/living/config.md`. Store **zero** serv
 ## 6. Optional Self-Hosted Git Server *(default: off)*
 - Enable **only** when explicitly toggled on in `/step 03-roadmap` (for example, lightweight Forgejo/Gitea container behind TLS, SSH port separated from host SSH, scheduled volume backups). Verify backup/restore once before relying on it.
 
-## 7. Pre-Mutation Confirmation & Rollback
+## 7. Pre-Mutation Confirmation, Bring Your Own & Rollback
+- Prefer a custom reverse proxy, container tool, or hosting workflow? Record it cleanly under Route C (`custom-platform.md`) using the same secret-hygiene and confirmation rules.
 - Before applying live host edits, summarize exact commands, affected ports/services, and rollback command; wait for explicit `"yes"` unless pre-authorized in `docs/living/method/conventions.md`.

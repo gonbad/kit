@@ -20,7 +20,7 @@ Lightweight, honest reality-check before building an unproven idea — **for any
 
 ## 2. `03-roadmap` Questions & Settings *(asked once accepted; plain language)*
 
-- **Depth:** `quick reality check` *(default: Evidence Against + facts vs. assumptions + verdict)* vs. `full customer product discovery` *(adds RAT/OST, Cold Start if marketplace, Hooked if existing-product retention)*.
+- **Depth:** `quick reality check` *(default: Evidence Against + facts vs. assumptions + verdict)* vs. `full customer product discovery` *(adds RAT/OST, Cold Start if marketplace, Hooked if existing-product retention)* vs. **your own research framework/checklist**.
 - **Private reference books supplied?** Check `modules/product-discovery/books/` *(optional user-supplied `.pdf`/`.epub`/`.md`/`.txt`, git-ignored and never required)*.
 
 ## 3. Contributed Steps (`docs/steps/<NN>-<slug>.md`)

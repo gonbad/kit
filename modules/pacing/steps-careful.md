@@ -6,12 +6,13 @@ Top-down, spec-first workflow for multi-component, high-risk, or long-lived proj
 Align shared domain terms (`Term (EN)` | `Term (Audience / FA)` | `Meaning`) in `docs/living/glossary.md`. Skip (`⏭️`) on `v2.0+` when unchanged.
 
 ## Step: `deliverables`
-Converge each external output's brief in `docs/living/deliverables.md` (`Path & Exact Format`, `Audience & Voice`, `Core Value / Thesis`, separate `Explicitly IN scope` and `Explicitly OUT of scope` lines, `Structure / Key Components`, `Agreed Verification Checks`, plus `Build References` and `Status: planned`). When `Document language` is Persian, write all keys in Persian (with `(English)` when helpful).
+Start Round 1 with **"About this step"** + readable draft briefs in `docs/living/deliverables.md` showing the **5 plain user-facing fields** (`Path & Exact Format`, `Audience & Voice`, `Core Value / Thesis`, separate `Explicitly IN scope` and `Explicitly OUT of scope` lines). Defer `Structure` and heavy non-default checks (such as browser screenshot runners) to architecture/pre-build, and keep `Build References` + `Status` tucked inside a compact AI-maintained folded metadata block at the bottom of `docs/living/deliverables.md`. When `Document language` is Persian, write all keys in Persian (with `(English)` when helpful).
 
 ## Step: `specs`
 Author or revise focused specs under `docs/living/product/<slug>.md`.
-- Run an internal `Clear / Partial / Missing` coverage scan across relevant categories only (`Scope`, `Data Model`, `UX`, `Non-Functional/Security`, `Integrations`, `Edge Cases`, `Constraints`, `Terminology`, `Completion Signals`, `Vague Adjectives`).
-- Ask **1 question per `Q#`** (no numeric cap), materiality-filtered (low-impact defaults → Assumptions), grouped *Core decisions* vs. *Details* when `>6`, each ending in `?` with 1-line **Why it matters**.
+- Start Round 1 with **"About this step" / "درباره این گام"** (what it is, what output it produces, why it helps) followed by a **readable short draft of the actual spec**, disputable assumptions, structured multi-line `⚠️ Concerns` (`Title` / `When it happens` / `Recommendation` / `Risk if kept as-is`, blank line between concerns; only if real risks exist), and open questions.
+- Run any `Clear / Partial / Missing` gap check **strictly internally** — never print a coverage-scan table at the top of user-facing analysis files, and use plain status wording (`decided`/`confirmed` and `needs your answer`, never `locked`/`open` or Persian `قفل`/`باز`).
+- Ask **1 question per `Q#`** (no numeric cap), materiality-filtered (low-impact defaults → Assumptions), grouped *Core decisions* vs. *Details* when `>6`, each ending in `?` with 1-line **Why it matters**, plus an explicit *"your own option"* on multi-option choices.
 - If `02-idea` captured an `architecture-draft.md`, surface *"We already discussed this during `02-idea` — confirm as-is or revise?"* before rewriting.
 
 ## Step: `consistency-check` *(optional read-only pre-build pass)*
