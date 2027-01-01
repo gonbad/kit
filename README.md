@@ -1,8 +1,8 @@
 # Kit
 
-Kit version: 1.2.0
+Kit version: 2.0.0
 
-A single, zero-install, pure-Markdown workspace template for AI coding agents (**Claude Code**, **Codex CLI / Desktop**, **OpenCode**, and **Antigravity**) that adapts automatically to beginners and power users alike.
+A zero-install, pure-Markdown workspace template for AI coding agents (**Claude Code**, **Codex CLI / Desktop**, **OpenCode**, and **Antigravity**) that adapts automatically to beginners and experienced builders alike. All core rules live directly in `CLAUDE.md` (with byte-identical copies in `AGENTS.md` and `GEMINI.md`), and all preferences, languages, advisor depth, and learned lessons live in `docs/living/preferences.md`.
 
 ## Quick Start
 
@@ -11,39 +11,42 @@ A single, zero-install, pure-Markdown workspace template for AI coding agents (*
    /step 01-language
    ```
    *(Optional shortcut: `/step 01 en en` or `/step 01 fa fa`.)*
-2. Follow the **3 starter steps** (plain language, no jargon required):
+2. Follow the **3 starter steps** (plain language, zero jargon required):
    - **`01-language`** — pick your chat and document languages and initialize local Git (automatic install attempt if missing).
-   - **`02-idea`** — share your high-level idea and any existing folders or reference samples (`existing/`).
-   - **`03-roadmap`** — answer a few simple questions about comfort level, pace, and project shape; `Kit` checks optional remote backup / missing tools and generates your tailored step files (`04-…`, `05-…`, …).
-3. Move forward one step at a time with **`/step`** (same session or a fresh session — it always remembers where you left off).
-4. Close a finished version and start a fix, improvement, or major new release with **`/new-version [major | minor | <description>]`**.
+   - **`02-idea`** — share your high-level idea and any imported folders or reference samples (`imports/`).
+   - **`03-roadmap`** — confirm a compact default plan (~4–5 extra steps, or expand into separate spec steps if you prefer), check optional online backup and missing tools, and generate your tailored steps (`04-…`, `05-…`, …).
+3. Move forward one step at a time with **`/step`** — or run **`/in-the-name-of-god`** at session start or after switching models to make sure the rules and latest file are loaded.
+4. Report bugs or changes anytime right inside chat with **`/issue [version] <description>`**, or close a completed version and open the next one with **`/new-version [major | minor | <description>]`**.
 
-Open `docs/` in **Obsidian** anytime for the clean visual view of your living documents, roadmap steps, and history.
+Open `docs/` in **Obsidian** anytime for a clean visual view of your living documents, steps, and version history.
 
-## Two Commands Total
+## Four Commands
 
 | Command | Purpose |
 | :--- | :--- |
-| `/step [number \| slug]` | Resume the active/next step, show the plain-language roadmap table, or jump straight to a numbered step (`docs/steps/<NN>-<slug>.md`). |
-| `/new-version [major \| minor \| <description>]` | Close the active version (preflight, lessons check, consistency check, verification, merge/branch rollover) and open a Minor fix/iteration or Major release. |
+| `/in-the-name-of-god` | Reminder command: load `CLAUDE.md` (when not already loaded this turn), read `docs/living/preferences.md` + mandated/relevant living docs, open the latest version file, and continue. |
+| `/issue [version] <description>` | Report a bug or issue in chat; opens/uses the named version folder if given, or appends a numbered issue doc to the current version otherwise. |
+| `/step [number \| slug]` | Resume the active/next step, show the plain-language roadmap table, or jump straight to a step (`docs/steps/<NN>-<slug>.md`). |
+| `/new-version [major \| minor \| <description>]` | Close the active version (preflight, lessons curation, consistency check, agreed checks) and open the next Minor or Major version folder. |
 
 ## What Makes `Kit` Different
 
-- **One workspace for every workflow:** Quick prototypes, carefully planned products, apps with multiple parts (such as desktop, server, and web admin), visual previews approved before coding, reusable generators, bulk offloading, multi-stage pipelines, cloud GPU notebooks, restricted-network proxy/mirror setup (only when needed), unified deployment (single server, Kubernetes, **or your own platform/API/MCP**), and product reality checks — enabled quietly behind the scenes when your goal actually calls for them.
-- **Open choices, beginner-first, expert-ready:** Plain language by default, every step opens with a brief *"About this step"* intro, multi-option choices always include *"your own option"*, and concise technical details unlock only in domains where you say you're comfortable.
-- **Safe by default:** 3 explicit **Safety Guardrails** (secret redaction, untrusted-input/URL/skill isolation with security-skills locked to verified snapshots, and explicit confirmation before irreversible actions), while every workflow rule stays customizable.
-- **Two clean-room quality checks:** A fresh-eyes readability review **plus** a separate check comparing every planned requirement against the finished output before shipping non-trivial deliverables.
+- **One workspace for many workflows:** Quick prototypes, spec-first products, multi-component apps, interactive visual previews before coding, repeatable software + MCP workflows, bulk offloading, layered pipelines, cloud GPU notebooks, restricted-network access (only when needed), unified deployment (single server, Kubernetes, or your own platform/API/MCP), and product reality checks — activated quietly when your goal calls for them.
+- **Self-contained rules, minimal chat:** The complete constitution lives right inside `CLAUDE.md` / `AGENTS.md` / `GEMINI.md`; detailed analysis stays in numbered files inside `docs/versions/`, keeping chat replies brief with clear clickable links and next actions.
+- **Pre-reviewed skills with zero local re-scan:** Catalogued skills are ready to use after your explicit `"yes"` without wasting time re-scanning them on your computer; only brand-new unlisted skills undergo security review.
+- **Beginner-first, expert-ready:** Plain language by default, concise *"About this step"* intros, open *"your own option"* choices, and technical details shown only where you mark yourself comfortable.
 
 ## Kit Family Repositories
 
 - **`Kit` (this repo, private):** `https://github.com/gonbad/kit`
-- **Other templates in the family:**
-  - `https://github.com/gonbad/base-kit` *(private, 4-command template)*
-  - `https://github.com/gonbad/general-kit` *(public, 7-command spec-driven template)*
-  - `https://github.com/gonbad/meta-kit` *(public, repeatable multi-instance template)*
-  - `https://github.com/gonbad/quick-kit` *(public, lightweight 2-command template)*
-  - `https://github.com/gonbad/kit-maker` *(public, template-builder template)*
+- **`Light Kit` (public, minimal companion):** `https://github.com/gonbad/light-kit`
+- **Other repos *(deprecated)*:**
+  - `https://github.com/gonbad/base-kit` *(deprecated)*
+  - `https://github.com/gonbad/general-kit` *(deprecated)*
+  - `https://github.com/gonbad/meta-kit` *(deprecated)*
+  - `https://github.com/gonbad/quick-kit` *(deprecated)*
+  - `https://github.com/gonbad/kit-maker` *(deprecated)*
 
-## Privacy & Clean-Room Boundary
+## Privacy
 
-Keep secrets, API keys, tokens, proxy passwords, local cluster packs, and personal reference books strictly out of Git (`.gitignore` covers `**/secrets/`, `.env*`, `kubeconfig*`, `packs/`, `/existing/*`, and `/modules/product-discovery/books/*`).
+Keep secrets, API keys, tokens, proxy passwords, local cluster packs, imported references, and personal reference books strictly out of Git (`.gitignore` covers `**/secrets/`, `.env*`, `kubeconfig*`, `packs/`, `/imports/*`, and `/modules/product-discovery/books/*`).

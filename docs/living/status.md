@@ -2,7 +2,6 @@
 
 Lifecycle: fresh
 Active phase: v1.0
-Active branch: unset
 Active step: 01-language
 Current focus: initial setup
 Active input: none

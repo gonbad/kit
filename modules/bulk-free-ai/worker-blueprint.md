@@ -5,7 +5,7 @@ Pure-Markdown blueprint for generating a **resumable, non-interactive stdlib-Pyt
 ## 1. Execution & Prompt Isolation
 
 - **Direct streaming protocol:** Prefer direct non-interactive streaming protocols (for example, `devin acp --process-model in-process` over JSON-RPC stdio) so structured tool events, writes, and errors are observable reliably without screen-scraping TUIs.
-- **Isolated empty `/tmp/` `cwd`:** Launch each worker subprocess with its working directory set to an empty temporary folder under `/tmp/` (passing absolute paths to target inputs/packets). This keeps repo-level `AGENTS.md`/`CLAUDE.md` instructions from polluting bulk worker prompts or wasting context.
+- **Isolated empty temp `cwd`:** Launch each worker subprocess with its working directory set to an empty OS temporary folder (e.g., `tempfile.TemporaryDirectory()` / `/tmp/`, passing absolute paths to target inputs/packets). This keeps repo-level `AGENTS.md`/`CLAUDE.md`/`GEMINI.md` instructions from polluting bulk worker prompts or wasting context.
 
 ## 2. Dual Splitting (Item Count + Byte Size)
 

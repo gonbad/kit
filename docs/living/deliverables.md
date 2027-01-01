@@ -1,6 +1,6 @@
 # Deliverables Registry
 
-*(Every external output under root `deliverables/` gets a **5-field plain-language brief** shown during review drafts — with separate `Explicitly IN scope` and `Explicitly OUT of scope` lines. Defer `Structure` and heavy non-default checks like browser screenshots to architecture/pre-build. Keep `Build References` and `Status` tucked inside the folded internal metadata block at the bottom so review drafts stay uncluttered. When `Document language` is Persian, write all visible keys in Persian — adding `(English)` only when helpful.)*
+*(Every external output under root `deliverables/` gets a **5-field plain-language brief** shown during review drafts — with separate `Explicitly IN scope` and `Explicitly OUT of scope` lines. Keep `Build References` and `Status` tucked inside the folded internal metadata block at the bottom so review drafts stay uncluttered. When `Document language` is Persian, write all visible keys in Persian — adding `(English)` only when helpful.)*
 
 ## Deliverables
 

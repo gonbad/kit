@@ -11,7 +11,7 @@ steps: ["triage", "build", "graduate", "glossary", "deliverables", "specs", "con
 
 # Project Pace (`fast` / `careful` / `custom`)
 
-Sets how much upfront planning runs before building, without disabling any of the **3 Safety Guardrails** (secret hygiene, untrusted-input/URL/skill isolation, irreversibility confirmation).
+Sets how much upfront planning runs before building, without disabling any of the **3 Safety Floors** (secret hygiene, untrusted-input/URL/skill isolation, irreversibility confirmation).
 
 ## 1. When to Suggest / When NOT to Suggest
 

@@ -9,7 +9,7 @@
 - Network reachability and mirrors/proxies: unset
 - Detected AI host and tools (last session): unset
 - Server access / deployment target: unselected
-- Git readiness and default branch: unset
+- Git readiness: unset
 - Effective Git identity and source: unset
 - User-owned backup remote: unset
 - Remote backup status: unset

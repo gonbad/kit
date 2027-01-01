@@ -30,7 +30,7 @@ Composable spec-to-verify pipeline for websites, SaaS portals, API backends, **a
 
 - **`web-prd` → `web-data` → `web-ux` → `web-arch`:** Focused living specs under `docs/living/product/` (replacing generic `pacing` `specs`; skipping/combining freely on `fast` pace).
 - **`build`** *(`fresh_session: true`; optionally split per component like `build-api`, `build-admin`, `build-desktop` for smaller checkpoints)*: Clean-room build honoring ignore-file hygiene and HTML Ground Truth when `design` is active.
-- **`web-verify`:** Blind Fresh-Eyes Audit + Requirements Convergence Check + agreed automated/visual checks.
+- **`web-verify`:** Agreed automated/visual checks plus any optional build verification configured in `docs/living/preferences.md`.
 
 ## 4. Living Docs & Project Paths Created
 

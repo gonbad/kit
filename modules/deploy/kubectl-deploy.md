@@ -308,7 +308,7 @@ spec:
 2. Validate locally before mutating:
    - `NO_PROXY="*" kubectl apply --dry-run=client --context <ctx> --namespace <ns> -f packs/<unit>.yaml` (or `-k <overlay>`)
    - `NO_PROXY="*" kubectl diff --context <ctx> --namespace <ns> -f packs/<unit>.yaml`
-3. Summarize the **secret-free** diff (chart versions, image tags, ports, replicas, ingress hosts, storage sizes, deletions) and wait for explicit **`"yes"`** confirmation before mutating the cluster (unless pre-authorized in `docs/living/method/conventions.md`).
+3. Summarize the **secret-free** diff (chart versions, image tags, ports, replicas, ingress hosts, storage sizes, deletions) and wait for explicit **`"yes"`** confirmation before mutating the cluster (unless pre-authorized in `docs/living/preferences.md`).
 4. **Apply in dependency order — keeping backend migration and rollout as ONE ordered unit:**
    - **Step A (data tier):** `postgresql-ha`, `rabbitmq`, optional `redis-ha` → confirm Ready.
    - **Step B (backend + migration as one maneuver):** Take a DB backup and check migration plan first. Verify that the Pack `migration` Job uses the **exact same backend image, env, secrets, and settings** and **completes before** new backend `Deployment`/`CronJob` pods serve traffic. If ordering is not enforced by the Pack operator, run an explicit one-off migration Job with matching env/secrets, `kubectl wait --for=condition=complete`, inspect logs, and then immediately apply the backend Pack (with `migration.enabled: false`). Never stop halfway or ship "backend now, migrate later."

@@ -46,7 +46,7 @@ Blueprints for running high-volume, repetitive tasks (large repo diff audits, ba
 
 ## 6. Composition Hooks, Risks & Workarounds
 
-- Integrates cleanly as the `bulk-free-ai` executor inside `layered-pipeline` (and inside `meta-instance` audits).
+- Integrates cleanly as the `bulk-free-ai` executor inside `layered-pipeline` (and inside `repeatable-work` software/MCP pipelines).
 - *Parallel shared-repo risk:* Concurrent workers writing or checking out inside a single repo can contend on `.git/index.lock` or alter each other's working tree; *recommended workaround:* give each parallel worker its own detached temporary `git worktree` cleaned up on exit or `Ctrl-C`.
 - *CLI/Git permission freedom:* Keep worker CLI/`git` access open as needed — pair freedom with `git worktree` isolation rather than rigid prompt caps.
 - *Proxy & secret leak risk:* Logging raw proxy URLs can expose credentials; *recommended workaround:* run a fast connectivity preflight before starting and strip/redact URL credentials from all logs and terminal output.

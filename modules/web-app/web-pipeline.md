@@ -24,6 +24,5 @@ Adapt depth freely to `Pace` (`fast` may combine `web-prd`..`web-arch` into one 
 - When `design` is active, **do not write UI code until approved interactive HTML/CSS/SVG/image previews exist for that surface**, then transcribe them as ground truth.
 
 ## 6. `web-verify`
-- **Pass A — Blind Fresh-Eyes Clean-Room Semantic Audit** (*only* deliverable + `deliverables.md` brief).
-- **Pass B — Separate Requirements Convergence Check** (full live specs vs. built deliverables, ignoring git diffs/`✅` claims; optional on `fast` pace).
-- **Pass C (agreed checks only):** Unit/integration/e2e tests, lint/typecheck/build, and agreed visual/RTL checks (never run unrequested heavy rendering suites). Separate technical verification from human acceptance and live deployment.
+- **Optional build verification (governed by `docs/living/preferences.md`):** Run the editable verification line configured there (default suggestion: blind Fresh-Eyes Clean-Room Semantic Audit + separate Requirements Convergence Check).
+- **Agreed checks:** Unit/integration/e2e tests, lint/typecheck/build, and agreed visual/RTL checks (never run unrequested heavy rendering suites). Separate technical verification from human acceptance and live deployment.

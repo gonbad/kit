@@ -1,6 +1,6 @@
 # `fast` Pace Step Blueprints (Lean, Zero Boilerplate)
 
-Reaches a working `v1` quickly and refines through real usage to a **Minimum Lovable Product (MLP)** — while keeping all 3 Safety Guardrails active.
+Reaches a working `v1` quickly and refines through real usage to a **Minimum Lovable Product (MLP)** — while keeping all 3 Safety Floors active.
 
 ## Step: `triage`
 Classify the goal or change request into one of two lanes:
@@ -12,7 +12,7 @@ Classify the goal or change request into one of two lanes:
 2. Run a 5-point ignore-file check before writing app code: (a) stack-aware `.gitignore` covers build/dependency caches and local DBs, (b) `.dockerignore` excludes `.git`, `.env*`, and `docs/secrets/` when containerized, (c) `.env.example` exists with placeholders only, (d) real `.env*` files are git-ignored, (e) `git check-ignore` passes before first commit.
 3. Open/resume an on-disk Build Journal synced to `Active input:` in `docs/living/status.md` for non-trivial changes.
 4. Build cleanly under root `deliverables/` (if `design` is active, only after user-approved visual previews).
-5. Run the **blind Fresh-Eyes Clean-Room Semantic Audit** + agreed smoke/test checks *(Requirements Convergence Check is optional on `fast` pace)*.
+5. Run agreed smoke/test checks plus any optional build verification configured in `docs/living/preferences.md`.
 6. Write build report, freeze journal, clear `Active input: none`, update `config.md` + Progress Rail, commit (`Source: assistant`), and hand off with 3 options.
 
 ## Step: `graduate` *(optional)*

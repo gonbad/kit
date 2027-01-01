@@ -30,4 +30,4 @@ Enable only the toggles selected in `docs/living/config.md` *(for dev-machine sa
 
 ## 7. Pre-Mutation Confirmation, Bring Your Own & Rollback
 - Prefer a custom reverse proxy, container tool, or hosting workflow? Record it cleanly under Route C (`custom-platform.md`) using the same secret-hygiene and confirmation rules.
-- Before applying live host edits, summarize exact commands, affected ports/services, and rollback command; wait for explicit `"yes"` unless pre-authorized in `docs/living/method/conventions.md`.
+- Before applying live host edits, summarize exact commands, affected ports/services, and rollback command; wait for explicit `"yes"` unless pre-authorized in `docs/living/preferences.md`.

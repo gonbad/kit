@@ -33,9 +33,9 @@ dist/
 *.log
 *.zip
 
-# Ignored drop folder for prior projects, existing materials, and samples (README stays tracked)
-/existing/*
-!/existing/README.md
+# Ignored drop folder for imported references, prior projects, and samples (README stays tracked)
+/imports/*
+!/imports/README.md
 
 # Ignored private reference books slot (README stays tracked)
 /modules/product-discovery/books/*

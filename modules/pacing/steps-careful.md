@@ -23,7 +23,5 @@ Before the first build on multi-spec projects, read all `docs/living/` specs rea
 2. Run a 5-point ignore-file check before writing app code: (a) stack-aware `.gitignore` covers build/dependency caches and local DBs, (b) `.dockerignore` excludes `.git`, `.env*`, and `docs/secrets/` when containerized, (c) `.env.example` exists with placeholders only, (d) real `.env*` files are git-ignored, (e) `git check-ignore` passes before first commit.
 3. Open/resume an on-disk Build Journal synced to `Active input:` in `docs/living/status.md`.
 4. Build cleanly under `deliverables/` (transcribing approved HTML Ground Truth when `design` is active).
-5. Run **two context-separated read-only passes** before freezing the Build Journal:
-   - **Pass A — Blind Fresh-Eyes Clean-Room Semantic Audit** (*only* deliverable + `deliverables.md` brief).
-   - **Pass B — Requirements Convergence Check** (live specs vs. deliverable, ignoring git diffs & `✅` claims; classifies `missing | partial | contradicts | unrequested`; appends `## Convergence Pass N` to the open Build Journal *only* for material gaps; untouched if clean; max 2 auto-passes before escalating).
+5. Run any **optional build verification** configured in `docs/living/preferences.md` (default editable line: blind Fresh-Eyes Clean-Room Semantic Audit + separate Requirements Convergence Check, max 2 auto-passes) before freezing the Build Journal.
 6. Write build report, freeze journal, clear `Active input: none`, mark `Status: verified` (or `built` if placeholders remain), sync `config.md` + Progress Rail, commit (`Source: assistant`), and hand off.

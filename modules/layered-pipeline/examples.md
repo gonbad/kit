@@ -28,4 +28,4 @@ Four sanitized DAG examples illustrating mixed executors and doc vs. non-doc out
 - `L1` (`strong-ai`, `docs/living/product/data-model.md`): Plain-noun entities & invariants.
 - `L2` (`human`, `deliverables/design/`): Approved interactive HTML/SVG variant sheets.
 - `L3` (`strong-ai`, `deliverables/app/`): Clean-room implementation + Build Journal.
-- `L4` (`code` + `human`, `docs/layers/04-acceptance/`): Automated tests + Fresh-Eyes Audit + owner walkthrough.
+- `L4` (`code` + `human`, `docs/layers/04-acceptance/`): Automated tests + owner walkthrough (+ any optional audit configured in `docs/living/preferences.md`).
